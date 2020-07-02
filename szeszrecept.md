@@ -1,7 +1,7 @@
 Ezek az alapértelmezett receptek,
 Egyes recepteket nehezebb elkészíteni, mások meglehetősen könnyűek. Ez az oka annak is, hogy az itt szereplő receptek közül néhányat kissé homályosabbnak tartanak.
 
-**Recept**    **Hozzávalók** **Főzésidő** **Desztilálás** **Érlelés/fa**  Alkohol  Hatások
+**Recept**    **Hozzávalók**︱**Főzésidő**︱**Desztilálás**︱**Érlelés/fa**︱**Alkohol**︱**Hatások**
  
   **Sör**       6 búza ︱ 8 perc︱nem︱3 év/bármelyik︱I
 
